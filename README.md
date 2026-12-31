@@ -2,7 +2,7 @@
 
 A structured learning workspace for Python, statistics, SQL, data analytics, machine learning, deep learning, generative AI, cloud computing, DevOps, cybersecurity, data engineering, MLOps and quantitative finance.
 
-**Start here:** [Master Learning Hub](LEARNING_HUB.md) · [Learning Roadmap](docs/LEARNING_ROADMAP.md) · [Cloud & Modern Technology Roadmap](docs/CLOUD_AND_MODERN_TECHNOLOGY_ROADMAP.md) · [Detailed Cloud Study Notes](cloud/README.md) · [Original Resource Catalogue](RESOURCE_CATALOG.md)
+**Start here:** [Master Learning Hub](LEARNING_HUB.md) · [Learning Roadmap](docs/LEARNING_ROADMAP.md) · [Cloud & Modern Technology Roadmap](docs/CLOUD_AND_MODERN_TECHNOLOGY_ROADMAP.md) · [Detailed Cloud Study Notes](cloud/README.md) · [Global Open-Source Repository Radar](GLOBAL_OPEN_SOURCE_REPOSITORY_RADAR.md) · [Original Resource Catalogue](RESOURCE_CATALOG.md)
 
 ## What this repository is
 
