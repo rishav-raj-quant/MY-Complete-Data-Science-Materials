@@ -1,105 +1,94 @@
-# The Grand Complete Data Science Guide With Videos And Materials
+# Complete Data Science, AI & Quantitative Finance Learning Library
 
-> **Master Learning Hub:** Start with [LEARNING_HUB.md](./LEARNING_HUB.md) for a curated index of your Python, data science, AI/ML, finance, quantitative research and AI-tutor repositories, plus selected official references.
+A structured learning workspace for Python, statistics, SQL, data analytics, machine learning, deep learning, NLP, generative AI, MLOps and quantitative finance.
 
+**Start here:** [Master Learning Hub](LEARNING_HUB.md) · [Learning Roadmap](docs/LEARNING_ROADMAP.md) · [Original Resource Catalogue](RESOURCE_CATALOG.md)
 
-## 1. Complete Python Playlist For Data Analytics And Data Science
+---
 
-- Python In English: https://www.youtube.com/watch?v=bPrmA1SEN2k&list=PLZoTAELRMXVNUL99R4bDlVYsncUNvwUBB
-- Python In Hindi: https://www.youtube.com/watch?v=MJd9d9Mpxg0&list=PLTDARY42LDV4qqiJd1Z1tShm3mp9-rP4v
+## What this repository is
 
-## 2. Complete Stats Playlist For Data Analytics And Data Science
+This repository combines study material, notebooks, project examples, external references and a guided learning path. It is designed to support both fundamentals and advanced applied work.
 
-- Stats In English One Shot: https://www.youtube.com/watch?v=LZzq1zSL1bs
-- Stats In English Detailed Playlist: https://www.youtube.com/watch?v=zRUliXuwJCQ&list=PLZoTAELRMXVMhVyr3Ri9IQ-t5QPBtxzJO
-- Stats In Hindi Detailed Playlist: https://www.youtube.com/watch?v=7y3XckjaVOw&list=PLTDARY42LDV6YHSRo669_uDDGmUEmQnDJ
+It is a learning library—not a claim that every included notebook, dataset, external link or model has been independently validated. Use the project quality checklist before relying on results.
 
-## 3. Complete SQL For Data Analytics And Data Science
+## Choose a learning path
 
-- Complete SQl Detailed Playlist English: https://www.youtube.com/watch?v=us1XyayQ6fU&list=PLZoTAELRMXVNMRWlVf0bDDSxNEn38u9Cl
-- Complete SQL Detailed Playlist Hindi : **Coming Soon**
-- Complete SQL One Shot : **Coming Soon**
+| Path | Start with | Then progress to |
+|---|---|---|
+| Python foundations | [Python materials](Python/) | [Python Bootcamp](https://github.com/rishav-raj-quant/mY-Python-Bootcamp) |
+| Statistics and analytics | [Statistics](Complete%20Statistics/) | SQL, EDA, feature engineering and reporting |
+| Machine learning | [Machine Learning](Machine%20Learning/) | [AI & ML Algorithmic Foundry](https://github.com/rishav-raj-quant/ai-ml-algorithmic-foundry) |
+| Deep learning and NLP | [Deep Learning](Complete%20Deep%20Learning/) · [NLP](Complete%20NLP%20For%20ML%20%26%20Deep%20Learning/) | Transformers, LLMs and evaluation |
+| Production AI | [Docker](Dockers/) · [Git and GitHub](Github%20And%20Git/) | [Production LLMOps](prod_llmops/) |
+| Quantitative finance | [FinGenAI Masterclass](https://github.com/rishav-raj-quant/FinGenAI-Masterclass) | [NSE Regime HMM](https://github.com/rishav-raj-quant/nse-regime-hmm) |
+| Credit risk | [Credit Risk Assessment ML](https://github.com/rishav-raj-quant/credit-risk-assessment-ml) | Model validation, monitoring and risk governance |
+| Learn through questions | [Socratic Tutor](AI-Tutors/socratic-tutor/SKILL.md) | Use one-question-at-a-time practice and spaced review |
 
-## 4. Git And Github Tutorials
+## Repository map
 
-- Git and Github Tutorials In English: https://www.youtube.com/watch?v=GW7B6vwktPA&list=PLZoTAELRMXVOSsBerFZKsdCaA4RYr4RGW
-- Git and Github Tutorials In Hindi: https://www.youtube.com/watch?v=8KtY8ihZ8ME
+| Folder / file | Purpose |
+|---|---|
+| [Python](Python/) | Python learning material |
+| [Complete Statistics](Complete%20Statistics/) | Statistics and probability |
+| [Complete MySQL Interview Materials](Complete%20MySQL%20Interview%20Materials/) | SQL and database practice |
+| [Machine Learning](Machine%20Learning/) | Machine-learning material |
+| [Complete Deep Learning](Complete%20Deep%20Learning/) | Deep-learning material |
+| [Complete NLP For ML & Deep Learning](Complete%20NLP%20For%20ML%20%26%20Deep%20Learning/) | NLP learning resources |
+| [ML Projects](ML%20Projects/) | Applied project material |
+| [Dockers](Dockers/) | Containerization resources |
+| [Github And Git](Github%20And%20Git/) | Version-control resources |
+| [prod_llmops](prod_llmops/) | LLMOps and production-oriented material |
+| [Walmart-SalesBot-and-SearchGPT](Walmart-SalesBot-and-SearchGPT/) | Applied AI project |
+| [AI-Tutors](AI-Tutors/) | AI-assisted tutoring instructions |
+| [docs](docs/) | Roadmap, quality standards and study templates |
 
-## 5. EDA And Feature Engineering And Feature Selection
+## A disciplined way to study
 
-- Feature Engineering Detailed Playlist: https://www.youtube.com/watch?v=6WDFfaYtN6s&list=PLZoTAELRMXVPwYGE2PXD3x0bfKnR0cJjN
-- Feature Selection Detailed Playlist: https://www.youtube.com/watch?v=uMlU2JaiOd8&list=PLZoTAELRMXVPgjwJ8VyRoqmfNs2CJwhVH
-- EDA Detailed Playlist : https://www.youtube.com/watch?v=F-X82zhIfBo&list=PLxvLUL96MOO6F8x2fLgFlNrJVcKPQuS3a
+1. Read the relevant concept and write a short explanation in your own words.
+2. Work through an example without copying every line.
+3. Solve a new problem or change the dataset/assumptions.
+4. Test edge cases and explain the result.
+5. Record what you learned and schedule a review.
 
-## 6. Machine Learning Playlist
+Suggested session structure: 60 minutes learning, 40 minutes practice, 20 minutes review. Adjust it to your schedule.
 
-- Detailed ML Playlist In English: https://www.youtube.com/watch?v=bPrmA1SEN2k&list=PLZoTAELRMXVPBTrWtJkn3wWQxZkmTXGwe
-- New ML Playlist 2023 In English(In Progress)- https://www.youtube.com/watch?v=ip4WxEZwEPc&list=PLZoTAELRMXVPMbdMTjwolBI0cJcvASePD
-- Machine Learning One Shot In English: https://www.youtube.com/watch?v=JxgmHe2NyeY
-- Machine Learning Playlist In Hindi: https://www.youtube.com/watch?v=7uwa9aPbBRU&list=PLTDARY42LDV7WGmlzZtY-w9pemyPrKNUZ
+Use the [study log template](docs/STUDY_LOG_TEMPLATE.md) to track sessions and the [learning roadmap](docs/LEARNING_ROADMAP.md) to choose the next topic.
 
-## 7. Complete Deep Learning And NLP Playlist:
+## Project quality and reproducibility
 
-- Complete Deep Learning And NLP Detailed Playlist In English: https://www.youtube.com/watch?v=YFNKnUhm_-s&list=PLZoTAELRMXVPGU70ZGsckrMdr0FteeRUi
-- Complete NLP Live Playlist English: https://www.youtube.com/watch?v=w3coRFpyddQ&list=PLZoTAELRMXVNNrHSKv36Lr3_156yCo6Nn
-- Complete Deep Learning And NLP Playlist Hindi: **Coming soon**
+Before presenting an analysis or model as a portfolio project, check:
 
-## 8. Important Frameworks for Production Deployments
+- Data source, provenance, permissions and data quality.
+- Clear target definition and leakage-safe validation.
+- Baselines, suitable metrics and error analysis.
+- Reproducible setup, dependencies and tests.
+- Honest limitations and references.
 
-- Flask Detailed Playlist In English: https://www.youtube.com/watch?v=4L_xAWDRs7w&list=PLZoTAELRMXVPBaLN3e-uoVRR9hlRFRfUc
-- Flask One Shot Hindi: https://www.youtube.com/watch?v=KF-rDqQfqz0
-- Gradio Framework: https://www.youtube.com/watch?v=wruyZWre2sM
-- BentoML: https://www.youtube.com/watch?v=i_FtfdOKa2M
-- MLflow and Dagshub: https://www.youtube.com/watch?v=qdcHHrsXA48
+For time-series and trading research, explicitly account for look-ahead bias, survivorship bias, fees, taxes, slippage, latency and out-of-sample testing.
 
-## 9. Complete AWS Sagemaker And Sagemaker Studio Tools
+See [Project Quality Checklist](docs/PROJECT_QUALITY_CHECKLIST.md).
 
-- Sagemaker Detailed Playlist: https://www.youtube.com/watch?v=LkR3GNDB0HI&list=PLZoTAELRMXVONh5mHrXowH6-dgyWoC_Ew
-- Sagemaker End to End Projects- **Coming Soon**
+## Related repositories
 
-## 10. Complete MLOPS tutorials
+- [AI & ML Algorithmic Foundry](https://github.com/rishav-raj-quant/ai-ml-algorithmic-foundry)
+- [FinGenAI Masterclass](https://github.com/rishav-raj-quant/FinGenAI-Masterclass)
+- [Claude Certified Architect Portal](https://github.com/rishav-raj-quant/claude-certified-architect-portal)
+- [NSE Regime HMM](https://github.com/rishav-raj-quant/nse-regime-hmm)
+- [My Python Bootcamp](https://github.com/rishav-raj-quant/mY-Python-Bootcamp)
 
-- Complete Dockers In One Shot English: https://www.youtube.com/watch?v=8vmKtS8W7IQ
-- MLFLOW End to End Tutorials With Deployment: https://www.youtube.com/watch?v=pxk1Fr33-L4
-- Evidently AI Model Monitoring: https://www.youtube.com/watch?v=cgc3dSEAel0
-- Complete Docker In One Shot Hindi: **Coming soon**
-- Complete Github Action In English: **Coming soon**
-- Complete Kubernetes And Kubeflow Tutorials: **Coming Soon**
+See [LEARNING_HUB.md](LEARNING_HUB.md) for the broader curated index.
 
-## 11. End To End ML,DL and NLP Projects- Entire Lifecycle Till Deployment Using Open Source Tools
+## Attribution, licensing and responsible use
 
-- End To End ML Projects Playlist In English: https://www.youtube.com/watch?v=S_F_c9e2bz4&list=PLZoTAELRMXVPS-dOaVbAux22vzqdgoGhG&index=1
-- End To End ML Playlist In Hindi: https://www.youtube.com/watch?v=NuwUnRpxq2c&list=PLTDARY42LDV7jzL_f68SY-eOQ9tY2lYvR
+This repository contains a mixture of original material, learning references and links to third-party resources. Each source may have different terms. Preserve attribution and license notices, and do not redistribute third-party material unless its license permits it. See the repository's [LICENSE](LICENSE) and the source project's own license for applicable terms.
 
-## 12. Generative AI And Open AI Playlist:
+Do not commit credentials, private information, restricted datasets or proprietary course material. Treat model outputs and financial backtests as educational until independently validated.
 
-- OPENAI Playlist English(In Progress): https://www.youtube.com/watch?v=CbpsDMwFG2g&list=PLZoTAELRMXVMTWGW9iS45ZTcMsntos6VO
-- Langchain Playlist(In Progress): https://www.youtube.com/watch?v=_FpT1cwcSLg&list=PLZoTAELRMXVORE4VF7WQ_fAl0L1Gljtar
-- ChainLit Playlist **(In Progress)**
+## Contributing
 
-## 13. Pyspark Complete Tutorials
+See [CONTRIBUTING.md](CONTRIBUTING.md). Prefer focused, documented changes that improve learning, reproducibility and maintainability.
 
-- Pyspark Detailed Playlist: https://www.youtube.com/watch?v=WyZmM6K7ubc&list=PLZoTAELRMXVNjiiawhzZ0afHcPvC8jpcg
+---
 
-## 14. Complete Data Science,Machine Learning And Deep Learning Interview Questions
-
-https://github.com/iNeuronai/interview-question-data-science-
-
-## Internships
-
-https://internship.ineuron.ai/
-
-## Data Science TrackerSheet For Learning
-
-https://drive.google.com/file/d/18doA_wMja2nAawcE6imIcfnEMf-Pir2n/view
-
-## Youtube Channels For Referring All Videos. Consider Subscribing and pressing the bell icon.
-
-- Krish Naik : https://www.youtube.com/@krishnaik06
-- Krish Naik Hindi: https://www.youtube.com/@krishnaikhindi
-- Success Stories By Krish(Coming up): https://www.youtube.com/channel/UCNSHtBgZ3dhcpv190JrK_LQ
-- Support Channel and Join this channel to get access to perks: https://www.youtube.com/channel/UCNU_lfiiWBdtULKOw6X0Dig/join our Data Science Project
-
-## Join Our Data Science Project Neuron
-
-https://ineuron.ai/one-neuron/Data-science-Projects-Neuron?source=one_neuron_listing
+**Learning principle:** understand the assumptions, implement the idea, test it, and explain where it can fail.
