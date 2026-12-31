@@ -26,7 +26,7 @@ This is the navigation page for learning material, projects and curated technica
 | MLOps and LLMOps | Model lifecycle, deployment, serving, monitoring, GPU infrastructure and cost controls |
 | Finance and risk | Financial statements, valuation, credit risk, derivatives, time series and quantitative research |
 
-See the [Cloud & Modern Technology Roadmap](./docs/CLOUD_AND_MODERN_TECHNOLOGY_ROADMAP.md) for provider services, labs and portfolio projects.
+Start with the [Cloud & Modern Technology Roadmap](./docs/CLOUD_AND_MODERN_TECHNOLOGY_ROADMAP.md), then study the [Detailed Cloud Notes Library](./cloud/README.md), which includes chapter notes, practical labs, review questions and official references.
 
 ## Your learning and project repositories
 
