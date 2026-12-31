@@ -1,5 +1,8 @@
 # The Grand Complete Data Science Guide With Videos And Materials
 
+> **Master Learning Hub:** Start with [LEARNING_HUB.md](./LEARNING_HUB.md) for a curated index of your Python, data science, AI/ML, finance, quantitative research and AI-tutor repositories, plus selected official references.
+
+
 ## 1. Complete Python Playlist For Data Analytics And Data Science
 
 - Python In English: https://www.youtube.com/watch?v=bPrmA1SEN2k&list=PLZoTAELRMXVNUL99R4bDlVYsncUNvwUBB
