@@ -8,7 +8,8 @@ This is the navigation page for learning material, projects and curated technica
 2. **Data science fundamentals:** [Complete Data Science Materials](https://github.com/rishav-raj-quant/MY-Complete-Data-Science-Materials)
 3. **Machine learning and AI:** [AI & ML Algorithmic Foundry](https://github.com/rishav-raj-quant/ai-ml-algorithmic-foundry)
 4. **Cloud, DevOps and infrastructure:** [Cloud & Modern Technology Roadmap](./docs/CLOUD_AND_MODERN_TECHNOLOGY_ROADMAP.md)
-5. **AI tutor:** [Socratic Tutor skill](./AI-Tutors/socratic-tutor/SKILL.md)
+5. **Global open-source radar:** [Major technology brands, startups, trending projects and specialist repositories](./GLOBAL_OPEN_SOURCE_REPOSITORY_RADAR.md)
+6. **AI tutor:** [Socratic Tutor skill](./AI-Tutors/socratic-tutor/SKILL.md)
 
 ## Technology learning map
 
