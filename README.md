@@ -2,15 +2,15 @@
 
 A structured learning workspace for Python, statistics, SQL, data analytics, machine learning, deep learning, generative AI, cloud computing, DevOps, cybersecurity, data engineering, MLOps and quantitative finance.
 
-**Start here:** [Master Learning Hub](LEARNING_HUB.md) · [Professional Portfolio](professional-portfolio/README.md) · [Learning Roadmap](docs/LEARNING_ROADMAP.md) · [Cloud & Modern Technology Roadmap](docs/CLOUD_AND_MODERN_TECHNOLOGY_ROADMAP.md) · [Detailed Cloud Study Notes](cloud/README.md) · [Topic-Based Open-Source Library](open-source/README.md) · [Global Open-Source Repository Radar](GLOBAL_OPEN_SOURCE_REPOSITORY_RADAR.md) · [Original Resource Catalogue](RESOURCE_CATALOG.md)
+**Start here:** [Master Learning Hub](LEARNING_HUB.md) · [Professional Finance & Risk Add-on](professional-portfolio/README.md) · [Learning Roadmap](docs/LEARNING_ROADMAP.md) · [Cloud & Modern Technology Roadmap](docs/CLOUD_AND_MODERN_TECHNOLOGY_ROADMAP.md) · [Detailed Cloud Study Notes](cloud/README.md) · [Topic-Based Open-Source Library](open-source/README.md) · [Global Open-Source Repository Radar](GLOBAL_OPEN_SOURCE_REPOSITORY_RADAR.md) · [Original Resource Catalogue](RESOURCE_CATALOG.md)
 
 ## What this repository is
 
 This repository combines study material, notebooks, project examples, external references and guided learning paths. It is a learning library—not a claim that every notebook, dataset, link, model or deployment has been independently validated. Use the [project quality checklist](docs/PROJECT_QUALITY_CHECKLIST.md) before relying on results.
 
-## Professional portfolio
+## Professional finance & risk add-on
 
-The [Professional Portfolio](professional-portfolio/README.md) presents data analytics, banking and credit-risk experience alongside finance, capital-markets and quantitative-risk study. It separates professional experience, applied projects, academic learning and external resources, and does not claim that every topic studied is professional experience.
+A complementary section covering equity research, financial-statement analysis, corporate finance, fixed income, derivatives, securities regulation and banking risk. This extends the existing data science, machine learning, AI and cloud learning library; it does not replace or redefine the core profile. See the [Professional Portfolio](professional-portfolio/README.md).
 
 ## Choose a learning path
 
@@ -43,10 +43,9 @@ The [Professional Portfolio](professional-portfolio/README.md) presents data ana
 | [Github And Git](Github%20And%20Git/) | Version-control resources |
 | [prod_llmops](prod_llmops/) | LLMOps and production-oriented material |
 | [AI-Tutors](AI-Tutors/) | AI-assisted tutoring instructions |
+| [professional-portfolio](professional-portfolio/) | Add-on: finance, markets, investment research and risk knowledge |
 | [docs](docs/) | Learning roadmaps, quality standards and study templates |
-| [cloud](cloud/) | Detailed cloud, Linux, networking, AWS, Azure, GCP, DevOps, security, data engineering, MLOps and SRE notes |
-| [open-source](open-source/) | Topic-based catalogues of important upstream projects, companies, startups and a dated trending watchlist |
-| [professional-portfolio](professional-portfolio/) | Professional profile, finance and risk knowledge map, applied casework and technical skills |
+| [cloud](cloud/) | Detailed cloud, Linux, networking, AWS, Azure, GCP, DevOps, security, data engineering, MLOps and SRE notes |\n| [open-source](open-source/) | Topic-based catalogues of important upstream projects, companies, startups and a dated trending watchlist |
 
 ## Study method
 
