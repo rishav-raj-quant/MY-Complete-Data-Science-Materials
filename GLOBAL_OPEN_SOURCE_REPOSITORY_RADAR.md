@@ -2,6 +2,8 @@
 
 A curated directory of important open-source repositories from major technology companies, cloud providers, AI labs, startups and developer communities. The goal is to help you learn from real engineering projects and follow the direction of the industry.
 
+**Use the topic-based companion library:** [Open-Source Learning Library](./open-source/README.md) — focused catalogues for data science, credit risk, generative AI, cloud engineering, data platforms, quantitative finance and security. The companion pages add learning priorities and practical project ideas; this file remains the wider discovery radar.
+
 **This is a curated learning list, not a live ranking or endorsement.** GitHub stars and trending positions change quickly. A project being popular does not mean it is secure, production-ready, suitable for every use case, or actively maintained. Check the repository's recent commits, releases, issues, license, security policy and governance before adopting it.
 
 ## How this catalogue is organized
