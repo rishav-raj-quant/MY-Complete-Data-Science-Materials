@@ -29,6 +29,21 @@ This is the navigation page for learning material, projects and curated technica
 
 Start with the [Cloud & Modern Technology Roadmap](./docs/CLOUD_AND_MODERN_TECHNOLOGY_ROADMAP.md), then study the [Detailed Cloud Notes Library](./cloud/README.md), which includes chapter notes, practical labs, review questions and official references.
 
+## Topic-based open-source project library
+
+Use the [Open-Source Learning Library](./open-source/README.md) to study upstream repositories in focused groups rather than following a large undifferentiated list.
+
+- [Data science and statistics](./open-source/01-data-science-and-statistics.md)
+- [Machine learning and credit risk](./open-source/02-machine-learning-and-credit-risk.md)
+- [Generative AI, agents and model infrastructure](./open-source/03-generative-ai-and-agents.md)
+- [Cloud and platform engineering](./open-source/04-cloud-and-platform-engineering.md)
+- [Data engineering and databases](./open-source/05-data-engineering-and-databases.md)
+- [Quantitative finance and risk](./open-source/06-quantitative-finance-and-risk.md)
+- [Security and developer tools](./open-source/07-security-and-developer-tools.md)
+- [Trending watchlist — 31 December 2026 snapshot](./open-source/08-trending-watchlist.md)
+
+The [Global Open-Source Repository Radar](./GLOBAL_OPEN_SOURCE_REPOSITORY_RADAR.md) remains the broader discovery catalogue. These topic pages add relevance, learning order and project ideas.
+
 ## Your learning and project repositories
 
 Descriptions are based on repository material and README content reviewed earlier. They do not imply every implementation, metric or notebook has been independently audited.
