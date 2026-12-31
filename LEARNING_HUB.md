@@ -11,6 +11,8 @@ This is the navigation page for learning material, projects and curated technica
 5. **Global open-source radar:** [Major technology brands, startups, trending projects and specialist repositories](./GLOBAL_OPEN_SOURCE_REPOSITORY_RADAR.md)
 6. **AI tutor:** [Socratic Tutor skill](./AI-Tutors/socratic-tutor/SKILL.md)
 
+**Finance & risk add-on:** [Professional Portfolio](./professional-portfolio/README.md) — a complementary path covering equity research, corporate finance, fixed income, derivatives and banking risk, alongside the existing data science and AI learning paths.
+
 ## Technology learning map
 
 | Domain | Topics |
